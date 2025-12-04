@@ -14,7 +14,7 @@ TODO:
 
 ### Basic workflow:
 
-1. Collect simultaneous fMRI and physio data during task presentation : *scanner_tasks*
+1. Collect simultaneous fMRI and physio data during task presentation : (See Experiments tab for [NDAR Collection](https://nda.nih.gov/edit_collection.html?id=3639))
 1. Build BIDS rawdata data structures from acquired sourcedata and NKI archive: [build_rawdata](https://github.com/labarlab-emorep-PatternClassify/build_rawdata)
 1. Check data quality: [func_mriqc](https://github.com/labarlab-emorep-PatternClassify/func_mriqc)
 1. Pre-process MRI data: [func_preprocess](https://github.com/labarlab-emorep-PatternClassify/func_preprocess)
